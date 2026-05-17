@@ -1,0 +1,686 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>pricesetting</class>
+ <widget class="QWidget" name="pricesetting">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>800</width>
+    <height>600</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>800</width>
+    <height>600</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QPushButton" name="saveBtn">
+   <property name="geometry">
+    <rect>
+     <x>620</x>
+     <y>20</y>
+     <width>160</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>160</width>
+     <height>50</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>160</width>
+     <height>50</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    /* 背景与文字 */
+  background-color:#00BBFF;        /* 醒目的蓝色背景 (可换: #E74C3C 红, #27AE60 绿) */
+    color: white;                     /* 白色文字，高对比度 */
+    
+    /* 字体 */
+    font-size: 20px;                  /* 清晰可读的字体大小 */
+    font-weight: bold;                /* 加粗 */
+    font-family: &quot;Microsoft YaHei&quot;, &quot;Segoe UI&quot;, sans-serif; /* 现代无衬线字体 */
+    
+    /* 图标与文字间距 */
+    padding: 13px 30px;               /* 内边距，给图标和文字足够空间 */
+    
+    /* 边框与圆角 */
+    border: none;                     /* 无边框，更现代 */
+    border-radius: 6px;               /* 圆角，柔和边缘 */
+    
+    /* 阴影 (可选，增加立体感) */
+    /* box-shadow: 0 3px 5px rgba(0, 0, 0, 0.2); */
+}
+
+/* 鼠标悬停效果 */
+QPushButton:hover {
+    background-color: #3498DB;        /* 稍亮的颜色 */
+}
+
+/* 按下效果 */
+QPushButton:pressed {
+    background-color: #21618C;        /* 稍暗的颜色，模拟按下 */
+    /* 可选：轻微下移效果 */
+    /* padding-top: 12px; */
+    /* padding-bottom: 8px; */
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="returnBtn">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>20</y>
+     <width>80</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>80</width>
+     <height>30</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>80</width>
+     <height>30</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">/* 返回按钮基础样式 */
+QPushButton {
+    /* 背景与文字 */
+    background-color: #F0F4F8;       /* 使用浅灰色代替纯白，以减少对比度并保持和谐 */
+    color: #333333;                   /* 深灰色文字，高对比度但不过于刺眼 */
+
+    /* 字体 */
+    font-size: 12px;                  /* 清晰可读的字体大小 */
+    font-weight: bold;                /* 加粗 */
+    font-family: &quot;Microsoft YaHei&quot;, &quot;Segoe UI&quot;, sans-serif; /* 现代无衬线字体 */
+
+    /* 边框与圆角 */
+    border: 1px solid #DDE5ED;        /* 浅灰色细边框，增加定义 */
+    border-radius: 6px;               /* 圆角，柔和边缘 */
+
+ 
+}
+
+/* 鼠标悬停效果 */
+QPushButton:hover {
+    background-color: #E1EEF7;        /* 更深一点的浅蓝色，提供交互反馈 */
+    color: #333333;                   /* 文字颜色保持为深灰色 */
+}
+
+/* 按下效果 */
+QPushButton:pressed {
+    background-color: #C7DBEC;        /* 再深一点的浅蓝色，模拟按下 */
+    color: #333333;                   /* 文字颜色保持为深灰色 */
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QGroupBox" name="groupBox">
+   <property name="geometry">
+    <rect>
+     <x>200</x>
+     <y>110</y>
+     <width>400</width>
+     <height>110</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>400</width>
+     <height>110</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>400</width>
+     <height>110</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">/* 设置整个 QGroupBox 的基本样式 */
+QGroupBox {
+	padding: 1px;
+    border: 1px solid #DDE5ED;       /* 细边框，柔和的颜色 */
+    border-radius: 8px;              /* 圆角，增加现代感 */
+          /* 顶部外边距，给标题留出空间 */
+     font-family: &quot;Microsoft YaHei&quot;, &quot;Segoe UI&quot;, sans-serif; /* 现代无衬线字体 */
+	 background-color: white;
+    
+}
+
+/* 设置 QGroupBox 标题的基本样式 */
+QGroupBox::title {
+  font-family: &quot;Microsoft YaHei&quot;, &quot;Segoe UI&quot;, sans-serif; /* 现代无衬线字体 */
+    color: #333333;                  /* 深灰色文字，高对比度 */
+    border-radius: 6px;              /* 圆角，与 QGroupBox 边角相呼应 */
+    position: absolute;              /* 固定位置 */
+    left: 10px;                      /* 距离左边的距离 */
+    top: -12px;                      /* 向上移动，位于边框之上 */
+}</string>
+   </property>
+   <property name="title">
+    <string/>
+   </property>
+   <widget class="QSpinBox" name="smallBox">
+    <property name="geometry">
+     <rect>
+      <x>230</x>
+      <y>40</y>
+      <width>120</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>120</width>
+      <height>30</height>
+     </size>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>120</width>
+      <height>30</height>
+     </size>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton">
+    <property name="geometry">
+     <rect>
+      <x>140</x>
+      <y>30</y>
+      <width>70</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>70</width>
+      <height>50</height>
+     </size>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>70</width>
+      <height>50</height>
+     </size>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="smalllocker">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>30</y>
+      <width>110</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>110</width>
+      <height>50</height>
+     </size>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>110</width>
+      <height>50</height>
+     </size>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel{
+  font-size: 14px;                  /* 较大字体，突出显示 */
+  font-weight: 700；
+}
+</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QGroupBox" name="groupBox_2">
+   <property name="geometry">
+    <rect>
+     <x>200</x>
+     <y>230</y>
+     <width>400</width>
+     <height>110</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>400</width>
+     <height>110</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>400</width>
+     <height>110</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">/* 设置整个 QGroupBox 的基本样式 */
+QGroupBox {
+	padding: 1px;
+    border: 1px solid #DDE5ED;       /* 细边框，柔和的颜色 */
+    border-radius: 8px;              /* 圆角，增加现代感 */
+          /* 顶部外边距，给标题留出空间 */
+     font-family: &quot;Microsoft YaHei&quot;, &quot;Segoe UI&quot;, sans-serif; /* 现代无衬线字体 */
+	 background-color: white;
+    
+}
+
+/* 设置 QGroupBox 标题的基本样式 */
+QGroupBox::title {
+  font-family: &quot;Microsoft YaHei&quot;, &quot;Segoe UI&quot;, sans-serif; /* 现代无衬线字体 */
+    color: #333333;                  /* 深灰色文字，高对比度 */
+    border-radius: 6px;              /* 圆角，与 QGroupBox 边角相呼应 */
+    position: absolute;              /* 固定位置 */
+    left: 10px;                      /* 距离左边的距离 */
+    top: -12px;                      /* 向上移动，位于边框之上 */
+}</string>
+   </property>
+   <property name="title">
+    <string/>
+   </property>
+   <widget class="QSpinBox" name="mediumBox">
+    <property name="geometry">
+     <rect>
+      <x>230</x>
+      <y>40</y>
+      <width>120</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>120</width>
+      <height>30</height>
+     </size>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>120</width>
+      <height>30</height>
+     </size>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_2">
+    <property name="geometry">
+     <rect>
+      <x>140</x>
+      <y>30</y>
+      <width>70</width>
+      <height>60</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>70</width>
+      <height>60</height>
+     </size>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>70</width>
+      <height>60</height>
+     </size>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="mediumlocker">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>30</y>
+      <width>110</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>110</width>
+      <height>50</height>
+     </size>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>110</width>
+      <height>50</height>
+     </size>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel{
+  font-size: 14px;                  /* 较大字体，突出显示 */
+  font-weight: 700；
+}
+</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QGroupBox" name="groupBox_3">
+   <property name="geometry">
+    <rect>
+     <x>200</x>
+     <y>350</y>
+     <width>400</width>
+     <height>110</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>400</width>
+     <height>110</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>400</width>
+     <height>110</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">/* 设置整个 QGroupBox 的基本样式 */
+QGroupBox {
+	padding: 1px;
+    border: 1px solid #DDE5ED;       /* 细边框，柔和的颜色 */
+    border-radius: 8px;              /* 圆角，增加现代感 */
+          /* 顶部外边距，给标题留出空间 */
+     font-family: &quot;Microsoft YaHei&quot;, &quot;Segoe UI&quot;, sans-serif; /* 现代无衬线字体 */
+	 background-color: white;
+    
+}
+
+/* 设置 QGroupBox 标题的基本样式 */
+QGroupBox::title {
+  font-family: &quot;Microsoft YaHei&quot;, &quot;Segoe UI&quot;, sans-serif; /* 现代无衬线字体 */
+    color: #333333;                  /* 深灰色文字，高对比度 */
+    border-radius: 6px;              /* 圆角，与 QGroupBox 边角相呼应 */
+    position: absolute;              /* 固定位置 */
+    left: 10px;                      /* 距离左边的距离 */
+    top: -12px;                      /* 向上移动，位于边框之上 */
+}</string>
+   </property>
+   <property name="title">
+    <string/>
+   </property>
+   <widget class="QSpinBox" name="bigBox">
+    <property name="geometry">
+     <rect>
+      <x>230</x>
+      <y>40</y>
+      <width>120</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>120</width>
+      <height>30</height>
+     </size>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>120</width>
+      <height>30</height>
+     </size>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_3">
+    <property name="geometry">
+     <rect>
+      <x>140</x>
+      <y>20</y>
+      <width>70</width>
+      <height>70</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>70</width>
+      <height>70</height>
+     </size>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>70</width>
+      <height>70</height>
+     </size>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="biglocker">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>30</y>
+      <width>110</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>110</width>
+      <height>50</height>
+     </size>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>110</width>
+      <height>50</height>
+     </size>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel{
+  font-size: 14px;                  /* 较大字体，突出显示 */
+  font-weight: 700；
+}
+</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QGroupBox" name="groupBox_4">
+   <property name="geometry">
+    <rect>
+     <x>200</x>
+     <y>470</y>
+     <width>400</width>
+     <height>110</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>400</width>
+     <height>110</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>400</width>
+     <height>110</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">/* 设置整个 QGroupBox 的基本样式 */
+QGroupBox {
+	padding: 1px;
+    border: 1px solid #DDE5ED;       /* 细边框，柔和的颜色 */
+    border-radius: 8px;              /* 圆角，增加现代感 */
+          /* 顶部外边距，给标题留出空间 */
+     font-family: &quot;Microsoft YaHei&quot;, &quot;Segoe UI&quot;, sans-serif; /* 现代无衬线字体 */
+	 background-color: white;
+    
+}
+
+/* 设置 QGroupBox 标题的基本样式 */
+QGroupBox::title {
+  font-family: &quot;Microsoft YaHei&quot;, &quot;Segoe UI&quot;, sans-serif; /* 现代无衬线字体 */
+    color: #333333;                  /* 深灰色文字，高对比度 */
+    border-radius: 6px;              /* 圆角，与 QGroupBox 边角相呼应 */
+    position: absolute;              /* 固定位置 */
+    left: 10px;                      /* 距离左边的距离 */
+    top: -12px;                      /* 向上移动，位于边框之上 */
+}</string>
+   </property>
+   <property name="title">
+    <string/>
+   </property>
+   <widget class="QSpinBox" name="hugeBox">
+    <property name="geometry">
+     <rect>
+      <x>230</x>
+      <y>40</y>
+      <width>120</width>
+      <height>30</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>120</width>
+      <height>30</height>
+     </size>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>120</width>
+      <height>30</height>
+     </size>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_4">
+    <property name="geometry">
+     <rect>
+      <x>140</x>
+      <y>20</y>
+      <width>70</width>
+      <height>80</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>70</width>
+      <height>80</height>
+     </size>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>70</width>
+      <height>80</height>
+     </size>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="hugelocker">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>30</y>
+      <width>110</width>
+      <height>50</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>110</width>
+      <height>50</height>
+     </size>
+    </property>
+    <property name="maximumSize">
+     <size>
+      <width>110</width>
+      <height>50</height>
+     </size>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel{
+  font-size: 14px;                  /* 较大字体，突出显示 */
+  font-weight: 700；
+}
+</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QLabel" name="changeamoutlabel">
+   <property name="geometry">
+    <rect>
+     <x>280</x>
+     <y>30</y>
+     <width>240</width>
+     <height>70</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>240</width>
+     <height>70</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>240</width>
+     <height>70</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel {
+ qproperty-alignment: AlignCenter;     
+color: #2C3E50;                   /* 深灰色文字，专业感 */
+    font-size: 18px;                  /* 较大字体，突出显示 */
+    font-weight: 600;                 /* 半粗体 */
+    padding: 8px 12px;                /* 水平内边距稍大 */
+    border-radius: 3px;
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

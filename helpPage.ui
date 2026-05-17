@@ -1,0 +1,507 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>helpPage</class>
+ <widget class="QWidget" name="helpPage">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>800</width>
+    <height>600</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>800</width>
+    <height>600</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <widget class="QLabel" name="helplabel">
+   <property name="geometry">
+    <rect>
+     <x>280</x>
+     <y>30</y>
+     <width>240</width>
+     <height>70</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>240</width>
+     <height>70</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>240</width>
+     <height>70</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel {
+ qproperty-alignment: AlignCenter;     
+color: #2C3E50;                   /* 深灰色文字，专业感 */
+    font-size: 18px;                  /* 较大字体，突出显示 */
+    font-weight: 600;                 /* 半粗体 */
+    padding: 8px 12px;                /* 水平内边距稍大 */
+    border-radius: 3px;
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="welcomeBtn">
+   <property name="geometry">
+    <rect>
+     <x>170</x>
+     <y>110</y>
+     <width>100</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>100</width>
+     <height>50</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>100</width>
+     <height>50</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    /* 背景与文字 */
+    background-color: #5D9CEC;        /* 淡蓝色背景，柔和醒目 (可替换为 #4FC3F7 或 #81D4FA 更浅的蓝) */
+    color: white;                     /* 白色文字，保持高对比度 */
+    
+    /* 字体 */
+    font-size: 13px;                  /* 清晰可读的字体大小 */
+    font-weight: bold;                /* 加粗 */
+    font-family: &quot;Microsoft YaHei&quot;, &quot;Segoe UI&quot;, sans-serif; /* 现代无衬线字体 */
+    
+    /* 边框与圆角 */
+    border: none;                     /* 无边框 */
+    border-radius: 6px;               /* 圆角，柔和边缘 */
+}
+
+/* 鼠标悬停效果 */
+QPushButton:hover {
+    background-color: #6DACEF;        /* 悬停时稍亮一些，但仍保持淡雅 */
+}
+
+/* 按下效果 */
+QPushButton:pressed {
+    background-color: #4A8AD9;        /* 按下时颜色稍深，体现反馈感 */
+    /* 可选：添加轻微下移模拟按下感 */
+    /* padding-top: 12px; */
+    /* padding-bottom: 8px; */
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="useguideBtn">
+   <property name="geometry">
+    <rect>
+     <x>290</x>
+     <y>110</y>
+     <width>100</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>100</width>
+     <height>50</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>100</width>
+     <height>50</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    /* 背景与文字 */
+    background-color: #5D9CEC;        /* 淡蓝色背景，柔和醒目 (可替换为 #4FC3F7 或 #81D4FA 更浅的蓝) */
+    color: white;                     /* 白色文字，保持高对比度 */
+    
+    /* 字体 */
+    font-size: 13px;                  /* 清晰可读的字体大小 */
+    font-weight: bold;                /* 加粗 */
+    font-family: &quot;Microsoft YaHei&quot;, &quot;Segoe UI&quot;, sans-serif; /* 现代无衬线字体 */
+    
+    /* 边框与圆角 */
+    border: none;                     /* 无边框 */
+    border-radius: 6px;               /* 圆角，柔和边缘 */
+}
+
+/* 鼠标悬停效果 */
+QPushButton:hover {
+    background-color: #6DACEF;        /* 悬停时稍亮一些，但仍保持淡雅 */
+}
+
+/* 按下效果 */
+QPushButton:pressed {
+    background-color: #4A8AD9;        /* 按下时颜色稍深，体现反馈感 */
+    /* 可选：添加轻微下移模拟按下感 */
+    /* padding-top: 12px; */
+    /* padding-bottom: 8px; */
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="problemBtn">
+   <property name="geometry">
+    <rect>
+     <x>410</x>
+     <y>110</y>
+     <width>100</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>100</width>
+     <height>50</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>100</width>
+     <height>50</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    /* 背景与文字 */
+    background-color: #5D9CEC;        /* 淡蓝色背景，柔和醒目 (可替换为 #4FC3F7 或 #81D4FA 更浅的蓝) */
+    color: white;                     /* 白色文字，保持高对比度 */
+    
+    /* 字体 */
+    font-size: 13px;                  /* 清晰可读的字体大小 */
+    font-weight: bold;                /* 加粗 */
+    font-family: &quot;Microsoft YaHei&quot;, &quot;Segoe UI&quot;, sans-serif; /* 现代无衬线字体 */
+    
+    /* 边框与圆角 */
+    border: none;                     /* 无边框 */
+    border-radius: 6px;               /* 圆角，柔和边缘 */
+}
+
+/* 鼠标悬停效果 */
+QPushButton:hover {
+    background-color: #6DACEF;        /* 悬停时稍亮一些，但仍保持淡雅 */
+}
+
+/* 按下效果 */
+QPushButton:pressed {
+    background-color: #4A8AD9;        /* 按下时颜色稍深，体现反馈感 */
+    /* 可选：添加轻微下移模拟按下感 */
+    /* padding-top: 12px; */
+    /* padding-bottom: 8px; */
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="callBtn">
+   <property name="geometry">
+    <rect>
+     <x>530</x>
+     <y>110</y>
+     <width>100</width>
+     <height>50</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>100</width>
+     <height>50</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>100</width>
+     <height>50</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton {
+    /* 背景与文字 */
+    background-color: #5D9CEC;        /* 淡蓝色背景，柔和醒目 (可替换为 #4FC3F7 或 #81D4FA 更浅的蓝) */
+    color: white;                     /* 白色文字，保持高对比度 */
+    
+    /* 字体 */
+    font-size: 13px;                  /* 清晰可读的字体大小 */
+    font-weight: bold;                /* 加粗 */
+    font-family: &quot;Microsoft YaHei&quot;, &quot;Segoe UI&quot;, sans-serif; /* 现代无衬线字体 */
+    
+    /* 边框与圆角 */
+    border: none;                     /* 无边框 */
+    border-radius: 6px;               /* 圆角，柔和边缘 */
+}
+
+/* 鼠标悬停效果 */
+QPushButton:hover {
+    background-color: #6DACEF;        /* 悬停时稍亮一些，但仍保持淡雅 */
+}
+
+/* 按下效果 */
+QPushButton:pressed {
+    background-color: #4A8AD9;        /* 按下时颜色稍深，体现反馈感 */
+    /* 可选：添加轻微下移模拟按下感 */
+    /* padding-top: 12px; */
+    /* padding-bottom: 8px; */
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+  <widget class="QStackedWidget" name="stackedWidget">
+   <property name="geometry">
+    <rect>
+     <x>40</x>
+     <y>170</y>
+     <width>701</width>
+     <height>371</height>
+    </rect>
+   </property>
+   <property name="currentIndex">
+    <number>0</number>
+   </property>
+   <widget class="QWidget" name="page">
+    <widget class="QLabel" name="welcomelabel">
+     <property name="geometry">
+      <rect>
+       <x>110</x>
+       <y>60</y>
+       <width>500</width>
+       <height>300</height>
+      </rect>
+     </property>
+     <property name="minimumSize">
+      <size>
+       <width>500</width>
+       <height>300</height>
+      </size>
+     </property>
+     <property name="maximumSize">
+      <size>
+       <width>500</width>
+       <height>300</height>
+      </size>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel {     
+        background-color: #FFFFFF;   /* 白色背景 */
+        color: #2C3E50;              /* 深灰色文字，清晰易读 */
+        font-size: 15px;             /* 较大的字体大小 */
+        font-weight: bold;           /* 加粗 */
+        font-family: &quot;Arial&quot;, sans-serif; /* 简洁的字体 */
+        padding: 6px;                /* 内边距使得文字不紧贴边缘 */
+        border-radius: 4px;          /* 圆角边缘 */
+        text-align: right;           /* 文字右对齐，使金额更加整洁 */
+    }</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="page_2">
+    <widget class="QLabel" name="useguidelabel">
+     <property name="geometry">
+      <rect>
+       <x>110</x>
+       <y>60</y>
+       <width>500</width>
+       <height>300</height>
+      </rect>
+     </property>
+     <property name="minimumSize">
+      <size>
+       <width>500</width>
+       <height>300</height>
+      </size>
+     </property>
+     <property name="maximumSize">
+      <size>
+       <width>500</width>
+       <height>300</height>
+      </size>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel {
+        background-color: #FFFFFF;   /* 白色背景 */
+        color: #2C3E50;              /* 深灰色文字，清晰易读 */
+        font-size: 15px;             /* 较大的字体大小 */
+        font-weight: bold;           /* 加粗 */
+        font-family: &quot;Arial&quot;, sans-serif; /* 简洁的字体 */
+        padding: 6px;                /* 内边距使得文字不紧贴边缘 */
+        border-radius: 4px;          /* 圆角边缘 */
+        text-align: right;           /* 文字右对齐，使金额更加整洁 */
+    }</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="page_3">
+    <widget class="QLabel" name="problemlabel">
+     <property name="geometry">
+      <rect>
+       <x>110</x>
+       <y>60</y>
+       <width>500</width>
+       <height>300</height>
+      </rect>
+     </property>
+     <property name="minimumSize">
+      <size>
+       <width>500</width>
+       <height>300</height>
+      </size>
+     </property>
+     <property name="maximumSize">
+      <size>
+       <width>500</width>
+       <height>300</height>
+      </size>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel { 
+        background-color: #FFFFFF;   /* 白色背景 */
+        color: #2C3E50;              /* 深灰色文字，清晰易读 */
+        font-size: 15px;             /* 较大的字体大小 */
+        font-weight: bold;           /* 加粗 */
+        font-family: &quot;Arial&quot;, sans-serif; /* 简洁的字体 */
+        padding: 6px;                /* 内边距使得文字不紧贴边缘 */
+        border-radius: 4px;          /* 圆角边缘 */
+        text-align: right;           /* 文字右对齐，使金额更加整洁 */
+    }</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="page_4">
+    <widget class="QLabel" name="calllabel">
+     <property name="geometry">
+      <rect>
+       <x>110</x>
+       <y>60</y>
+       <width>500</width>
+       <height>300</height>
+      </rect>
+     </property>
+     <property name="minimumSize">
+      <size>
+       <width>500</width>
+       <height>300</height>
+      </size>
+     </property>
+     <property name="maximumSize">
+      <size>
+       <width>500</width>
+       <height>300</height>
+      </size>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QLabel {
+        background-color: #FFFFFF;   /* 白色背景 */
+        color: #2C3E50;              /* 深灰色文字，清晰易读 */
+        font-size: 15px;             /* 较大的字体大小 */
+        font-weight: bold;           /* 加粗 */
+        font-family: &quot;Arial&quot;, sans-serif; /* 简洁的字体 */
+        padding: 6px;                /* 内边距使得文字不紧贴边缘 */
+        border-radius: 4px;          /* 圆角边缘 */
+        text-align: right;           /* 文字右对齐，使金额更加整洁 */
+    }</string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QPushButton" name="returnBtn">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>20</y>
+     <width>80</width>
+     <height>30</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>80</width>
+     <height>30</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>80</width>
+     <height>30</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">/* 返回按钮基础样式 */
+QPushButton {
+    /* 背景与文字 */
+    background-color: #F0F4F8;       /* 使用浅灰色代替纯白，以减少对比度并保持和谐 */
+    color: #333333;                   /* 深灰色文字，高对比度但不过于刺眼 */
+
+    /* 字体 */
+    font-size: 12px;                  /* 清晰可读的字体大小 */
+    font-weight: bold;                /* 加粗 */
+    font-family: &quot;Microsoft YaHei&quot;, &quot;Segoe UI&quot;, sans-serif; /* 现代无衬线字体 */
+
+    /* 边框与圆角 */
+    border: 1px solid #DDE5ED;        /* 浅灰色细边框，增加定义 */
+    border-radius: 6px;               /* 圆角，柔和边缘 */
+
+   
+}
+
+/* 鼠标悬停效果 */
+QPushButton:hover {
+    background-color: #E1EEF7;        /* 更深一点的浅蓝色，提供交互反馈 */
+    color: #333333;                   /* 文字颜色保持为深灰色 */
+}
+
+/* 按下效果 */
+QPushButton:pressed {
+    background-color: #C7DBEC;        /* 再深一点的浅蓝色，模拟按下 */
+    color: #333333;                   /* 文字颜色保持为深灰色 */
+}</string>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

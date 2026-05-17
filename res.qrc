@@ -1,0 +1,34 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icon/deposit.png</file>
+        <file>icon/retrieve.png</file>
+        <file>i18n.json</file>
+        <file>pic/adv1.png</file>
+        <file>pic/adv2.png</file>
+        <file>pic/adv3.png</file>
+        <file>pic/lockerinformation.png</file>
+        <file>icon/noselect.png</file>
+        <file>icon/select.png</file>
+        <file>icon/success.png</file>
+        <file>icon/fail.png</file>
+        <file>icon/retrievefail.png</file>
+        <file>icon/open.png</file>
+        <file>pic/lockerinfor.png</file>
+        <file>pic/background.png</file>
+        <file>icon/passwordfail.png</file>
+        <file>icon/confirm.png</file>
+        <file>pic/ns2.png</file>
+        <file>pic/nk.png</file>
+        <file>icon/enter.png</file>
+        <file>icon/BackSpace.png</file>
+        <file>icon/backspace.png</file>
+        <file>icon/low.png</file>
+        <file>icon/retrieve2.png</file>
+        <file>icon/deposit2.png</file>
+        <file>icon/play.png</file>
+        <file>icon/pause.png</file>
+        <file>icon/close.png</file>
+        <file>icon/success_1.png</file>
+        <file>icon/delete.png</file>
+    </qresource>
+</RCC>
